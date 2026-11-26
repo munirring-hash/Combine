@@ -1,10 +1,17 @@
-# COMBINE
-CODM Gaming Community App
 
-## Features
-- Player Chat
-- Clans
-- Tournaments
-- Live Matches
-- Player Highlights
-- Admin Dashboard
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.combine.codm'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.combine.codm'
+        minSdk 23
+        targetSdk 36
+        versionCode 1
+        versionName '1.0'
+    }
+}
